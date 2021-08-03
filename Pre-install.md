@@ -9,8 +9,7 @@
  - [Reinstall Skyrim](#reinstalling-skyrim-vr)
  - [Creation Club Updating Protection](#creation-club-updating-protection)
  - [Start Skyrim VR](#start-skyrim-vr)
- - [Using Wabbajack](#using-wabbajack)
- - [Preparations](#preparations)
+ - [Installing Wabbajack](#using-wabbajack)
 
 # Pre-Installation
 
@@ -68,7 +67,5 @@ After you have done everything above and got a clean Skyrim VR installation read
 Start the game and exit once you're in the main menu. This will make sure that some of the tools the Mod Organizer that comes with Auriel's Dream will find the Skyrim VR folder.
 
 ## Using Wabbajack
-
-## Preparations
 
 Grab the latest release of Wabbajack from [here](https://github.com/wabbajack-tools/wabbajack/releases) and place the `Wabbajack.exe` file in a _working folder_. This folder **must not** be in a _common folders_ like your Desktop, Downloads or Program Files folder. It's best to create a Wabbajack folder near the root level of your drive like `C:/Wabbajack`.
