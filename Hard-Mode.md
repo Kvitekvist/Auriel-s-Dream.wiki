@@ -11,7 +11,7 @@ Hard mode makes the game significantly harder. There are more enemies, they have
 5. [True Miraak-Harder Miraak](https://www.nexusmods.com/skyrimspecialedition/mods/6297) Powers up Miraak.
 6. [Harder Dragons Addon](https://www.nexusmods.com/skyrimspecialedition/mods/46260) Dragons har much harder to take down. MUCH harder.
 7. [Scarcity SE - Less Loot Mod](https://www.nexusmods.com/skyrimspecialedition/mods/8647) Loot becomes much less scares, slowing down your economical growth, and makes finding good treasure much more exciting. You also get less special loot.
-8. [Bring Your Silver Lite Vamps Ghosts and Werewolves version] You will need silver weapons to better deal with vampires, ghosts and werewolves!
+8. [Bring Your Silver Lite](https://www.nexusmods.com/skyrimspecialedition/mods/3496) You will need silver weapons to better deal with vampires, ghosts and werewolves!
 
 ## Tips to beating Hard Mode: 
 1. Use skill potions. They are much stronger in Auriel's Dream.
