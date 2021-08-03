@@ -1,3 +1,5 @@
+[Back to Readme](https://github.com/Kvitekvist/Auriel-s-Dream/blob/master/README.md)
+
 # Updating
 
 If this Modlist receives an update please check the Changelog before doing anything. Always backup your saves or start a new game after updating.
