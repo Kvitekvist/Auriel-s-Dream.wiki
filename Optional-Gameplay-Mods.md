@@ -1,3 +1,5 @@
+[Back to Readme](https://github.com/Kvitekvist/Auriel-s-Dream/blob/master/README.md)
+
 # Optional Gameplay mods
 
 Here you can learn more about the optional mods you can activate for some additional changes to the modlist. No matter which you choose, load order will be optional.
