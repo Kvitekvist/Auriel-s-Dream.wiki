@@ -1,4 +1,6 @@
-### Problems with Wabbajack
+[Back to Readme](https://github.com/Kvitekvist/Auriel-s-Dream/blob/master/README.md)
+
+# Problems with Wabbajack
 
 There are a lot of different scenarios where Wabbajack will produce an error. I recommend re-running Wabbajack before posting anything. Wabbajack will continue where it left off so you lose no progress.
 
