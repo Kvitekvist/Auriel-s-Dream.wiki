@@ -1,3 +1,5 @@
+[Back to Readme](https://github.com/Kvitekvist/Auriel-s-Dream/blob/master/README.md)
+
 - [Pre-Installation](#pre-installation)
  - [Installing Microsoft Visual C++ Redistributable Package](#installing-microsoft-visual-c-redistributable-package)
  - [Steam Config](#steam-config)
