@@ -1,0 +1,10 @@
+# Optional Game Mode - Survival Mode
+Survial mode adds survial elements to the modlist. You now need to eat, sleep and stay warm while you progress through the wilderness of Skyrim. This game mode is compatible with Hard Mode as well.
+
+## What is included in Survival Mode
+
+![image](https://i.ibb.co/5LTCpVt/surivial.jpg)
+
+1. [iNeed - Food Water and Sleep - Continued](https://www.nexusmods.com/skyrimspecialedition/mods/19390). Very popular mod that makes food much more relevant. Pairs very well with Campire and Frostfall for the ultimate surival experience.
+2. [Campfire](https://www.nexusmods.com/skyrimspecialedition/mods/667) & [Frostfall](https://www.nexusmods.com/skyrimspecialedition/mods/671) - Create a camp anywhere you like, stay warm and safe!
+3. Food effect for Frostfall - Additional effects added to food.
