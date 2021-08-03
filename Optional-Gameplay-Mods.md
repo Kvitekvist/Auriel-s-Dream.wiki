@@ -20,7 +20,7 @@ Some users struggle to get this working.
 9. [Apocalypse - Ordinator Compatibility Patch](https://www.nexusmods.com/skyrimspecialedition/mods/1090) Needed if you want both Apocalypse & Ordinator.
 10. [Simple Realistic Archery VR](https://www.nexusmods.com/skyrimspecialedition/mods/28524) You have to draw each arrow manually after each shot. Feels quite immersive.
 11. [RealmOfLorkan_HelgenShard] Adds a single shard to Helgen that can take you back to Realm of Lorkhan.
-12. Faster Respawn - Areas reset after only 3 days. Reduces save file bloat and allows for players to clear out dungeons that are already done more frequently.
-13.[Realistic AI Detection SE (better sneaking)](https://www.nexusmods.com/skyrimspecialedition/mods/2345) Makes sneaking a lot harder but also much more realistic.
+12. [Faster Respawn](https://www.nexusmods.com/skyrimspecialedition/mods/6235) - Areas reset after only 3 days. Reduces save file bloat and allows for players to clear out dungeons that are already done more frequently.
+13.[Realistic AI Detection SE better sneaking](https://www.nexusmods.com/skyrimspecialedition/mods/2345) Makes sneaking a lot harder but also much more realistic.
 14. [Know Your Enemy - Trait-based resistances and weaknesses](https://www.nexusmods.com/skyrimspecialedition/mods/13807) With this, wepaons and spells deal different damage based on enemy type and armor type they are using. See the mod page for all the changes this adds, or explore in game.
 15. [SK-TamrielWordspaceModdersMaps](https://www.nexusmods.com/skyrim/mods/2251) This is just a map to help debugging issues. When active, it adds a grid system to the world map that helps pinpoint where a problem is.
