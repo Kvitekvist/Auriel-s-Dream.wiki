@@ -18,3 +18,4 @@ Hard mode makes the game significantly harder. There are more enemies, they have
 2. Bring a follower.
 3. You do not need to kill all enemies. You can run past or sneak past some groups.
 4. Area Damage is very useful in this mode.
+5. Play on Adept difficulty.
