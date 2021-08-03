@@ -4,7 +4,7 @@
 
 Here you can learn more about the optional mods you can activate for some additional changes to the modlist. No matter which you choose, load order will be optional.
 
-![image](https://i.ibb.co/Yc0vVy3/optional-mods.jpg)
+![image](https://github.com/Kvitekvist/Auriel-s-Dream/blob/master/images/optional_gameplay_mods.png?raw=true)
 1. [BlockSteal Papyrus](https://www.nexusmods.com/skyrimspecialedition/mods/32605) This mod prevents you from accidentaly stealing stuff. With this mod you need to be sneaking to be able to steal things that are placed around in Skyrim.
 2. [NavigateVR](https://www.nexusmods.com/skyrimspecialedition/mods/47174) Lets you navigate Skyrim a handheld map and compass.
 3. [MageVR](https://www.nexusmods.com/skyrimspecialedition/mods/21297) - Popular mod, mostly for the backpack feature and spell gestures.
