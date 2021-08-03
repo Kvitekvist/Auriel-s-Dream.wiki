@@ -1,3 +1,5 @@
+[Back to Readme](https://github.com/Kvitekvist/Auriel-s-Dream/blob/master/README.md)
+
 # Optional Hard Mode
 
 Hard mode makes the game significantly harder. There are more enemies, they have more HP, do more damage and have access to better spell and more agressive AI. Activate at your own risk!
