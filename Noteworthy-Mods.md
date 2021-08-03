@@ -1,4 +1,6 @@
-### Noteworthy Mods
+[Back to Readme](https://github.com/Kvitekvist/Auriel-s-Dream/blob/master/README.md)
+
+# Noteworthy Mods
 
 1. [Completionist - Quest Tracker](https://www.nexusmods.com/skyrimspecialedition/mods/46358)
 This mod is visible only in the Mod Configuration window, and it helps you keep track of all quests done and not done, as well as all unique items you have and are missing.
