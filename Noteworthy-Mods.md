@@ -50,6 +50,57 @@ In cooking pots you can take basic health, mana or stamina potions, combine two 
 Reading a skill book now permanently increases your skill leaning speed by 5% per book.
 
 
+## New Player Homes
+Auriel's Dream gomes with a few selected player homes. Most are small and light, one of them are for those who want a neat place to display most of all the unique items found in Skyrim. There are no major castles or similar added.
 
+1. Halla
+Location: Whiterun (near Honningbrew Meadary)
+Price: Free
+Aquasition: Get key from burnt corpse at Helgen
+Enchanting Table: Yes
+Smithing station: Yes
+Alchemy bench: Yes
+Size: Small
+Comment: 
 
+2. Ruska
+3. Tirashan
+4. Rayek's End
+5. Phantom Rock
 
+## New gear
+1. Redguard Armor
+2. DX Weapons
+3. DX Dark Knight
+4. Knights of the Nine
+5. Wizard Hats
+6. Hedge Armor
+7. Armor and Clothing extension
+8. Common clothes and armor
+
+## New Spells
+1. Bound Shield
+2. IHarvest
+3. Wards Functionality Extended
+4. Rune spell tweaks
+5. High level enemies - Rasied Ability Cap
+6. Magelight Multi Cast
+7. Energy Shield
+8. WaterWalking and Running Spell tome
+9. Bound Tools
+10. Ressurect
+11. Oblivion Black Soul Gem Creation
+
+## New Locations / Quests
+1. Helgen Reborn
+2. Beyond Skyrim - Burma
+3. Falskaar
+4. Wyrmstooth
+
+## Secretly placed items
+
+1.
+2.
+3.
+4.
+5.
