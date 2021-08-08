@@ -1,4 +1,4 @@
-[Back to Readme](https://github.com/Kvitekvist/Auriel-s-Dream/blob/master/README.md)
+[Back to Readme](https://github.com/Kvitekvist/FUS/blob/main/README.md)
 
 # Downloading and Installing
 Next step is to download the modlist and install it.
