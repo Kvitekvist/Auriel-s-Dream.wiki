@@ -18,3 +18,5 @@ The download and installation process can take a very long time depending on you
 4. Click the Go/Begin button
 5. Wait for Wabbajack to finish
 6. If you run into any issues see the next section. If the installation is successful, proceed to [Post-Installation](#post-installation).
+
+If you had any issue with Wabbajack, then check out [Problems with Wabbajack](https://github.com/Kvitekvist/FUS/wiki/Problems-with-Wabbajack)
