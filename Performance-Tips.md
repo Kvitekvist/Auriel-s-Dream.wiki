@@ -4,6 +4,7 @@
  - [Nvidia Control Panel settings](#nvidia-control-panel-settings)
  - [SuperSampling](#supersampling)
  - [Mods that drain FPS](#mods-that-drain-fps)
+ - [INI settings that drain FPS](#ini-settings-that-drain-fps)
  - [ENB settings that drain FPS](#enb-settgins-that-drain-fps)
  - [Quest2: My best tips and tricks](#quest2-my-best-tips-and-tricks)
 
@@ -14,6 +15,8 @@
 ## SuperSampling
 
 ## Mods that drain FPS
+
+## INI Settings that drain FPS
 
 ## ENB Settings that drain FPS
 
