@@ -26,4 +26,8 @@
 3. Set SS to 70 or 80 %
 4. Best performance ENB  prest = High Fidelity (choose oled or lcd depending on your headset)
 5. VrVision offers even better performance than ENB
-6. Check out these 
+6. Check out these Quest settings
+7. Play wired, not wireless
+8. If you play wireless, use Airlink so that you still can use opencomposite (does not work with Virtual Desktop)
+9. If you play wireless, make sure your PC is connected to Ethernet (cable from your router to your PC) and that your headset is in the same room as your router when you play.
+10. If you play wireless, Make sure that you are connected to a 5ghz wireless channel, not a 2.4 ghx channel.
