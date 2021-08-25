@@ -14,6 +14,9 @@ Then navigate to the Presets menu by pressing the symbol in the top left (the th
 
 Now you will need to toggle on some options:
 ![image](https://github.com/Kvitekvist/Auriel-s-Dream/blob/master/images/essentail_toggle.png?raw=true)
+
+If this is your first time install, and if any options are toggled on, then toggle everything off before you continue to the next steps.
+
 1. You must activate the the "00 Essential Files" option. All others are optional.
 2. "00 3D Audio" ads 3D audio \ surround to SkyrimVR. Really good, effectively essential, but you might get a bit more performance without.
 3. SteamVR - This is on by default, necessary if you run the game via SteamVR.
