@@ -19,6 +19,15 @@ Really nice system for equiping stuff without opening a menu.
 
 [Be Seated](https://www.nexusmods.com/skyrimspecialedition/mods/16613) This mod lets you sit down in taverns, and order food and drinks while sitting down. Immersive, but can be buggy.
 
+[VR Menu Mouse Fix](https://www.nexusmods.com/skyrimspecialedition/mods/33414)
+This mod lets you use the controllers as a mouse pointer to navigate menus.
+
+[Realistic Mining for VR](https://www.nexusmods.com/skyrimspecialedition/mods/16692)
+Since mining is a little buggy in SkyrimVR, its safer to mine by holding a pickaxe and swinging your controller towards the ore. The mined ore will then fall on the ground next to you.
+
+[Simple Realistic Archery VR](https://www.nexusmods.com/skyrimspecialedition/mods/28524)
+With this mod active you will need to pull arrows from your back instead of getting arrows automagically appear in your hands.
+
 ## Fixes
 
 [GIST - Genuinely Intelligent Soul Trap SE](https://www.nexusmods.com/skyrimspecialedition/mods/15755)
