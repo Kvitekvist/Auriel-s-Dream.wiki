@@ -13,7 +13,7 @@ Then navigate to the Presets menu by pressing the symbol in the top left (the th
 ![image](https://i.ibb.co/YkFSZJ1/enb3.jpg)
 
 Now you will need to toggle on some options:
-![image](https://github.com/Kvitekvist/Auriel-s-Dream/blob/master/images/essentail_toggle.png?raw=true)
+![image](https://github.com/Kvitekvist/Auriel-s-Dream/blob/master/images/essential%20files.jpg)
 
 If this is your first time install, and if any options are toggled on, then toggle everything off before you continue to the next steps.
 
