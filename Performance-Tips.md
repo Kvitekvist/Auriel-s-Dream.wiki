@@ -1,11 +1,20 @@
 [Back to Readme](https://github.com/Kvitekvist/Auriel-s-Dream/blob/master/README.md)
 
 - [Performance Tips](#performance-tips)
- - [Nvidia Control Panel settings](#nvidia-control-panel-settings)
- - [Windows Settings](#windows-settings)
- - [SuperSampling](#supersampling)
- - [INI settings that drain FPS](#ini-settings-that-drain-fps)
- - [Quest2: My best tips and tricks](#quest2-my-best-tips-and-tricks)
+ - [How To Check Performance](#how-to-check-performance)
+  - [What The Numbers Mean](#what-the-numbers-mean)
+ - [For Quest Users: Oculus Debug Tool](#for-quest-users---oculus-debug-tool)
+  - [Setting Fixed Half Frame Rate](#setting-fixed-half-frame-rate-1)
+  - [Checking Performance On Quest 2](#checking-performance-on-quest-2)
+ - [How To Adjust Performance](#how-to-adjust-performance)
+  - [Nvidia Control Panel Settings](#nvidia-control-panel-settings)
+  - [Windows Settings](#windows-settings)
+  - [A Note On Oculus Quest And Other Oculus Meta Devices](#a-note-on-oculus-quest-and-other-oculus-meta-devices)
+   - [With Open Composite You Will See Vive Wands Instead Of Quest Controllers](#with-open-composite-you-will-see-vive-wands-instead-of-quest-controllers)
+   - [Stuff That Doesnt Work With Opencomposite](#stuff-that-doesnt-work-with-opencomposite)
+ - [Supersampling](#supersampling)
+ - [INI Settings That Drain FPS](#ini-settings-that-drain-fps)
+
 
 # Performance Tips
 First of all, we recommend playing the game on a render resolution of 100% (SteamVR) or 1.0 (Oculus). If you have an increased render resolution, your performance will suffer. On Oculus quest, we actually recommend a lower render resolution of 0.7 (see below for [Quest settings](#a-note-on-oculus-quest)).
