@@ -54,11 +54,11 @@ If your GPU is not at max load, but you still see reprojection, this is perfectl
 
 ## How to adjust performance
 
-## Nvidia Control Panel settings
+### Nvidia Control Panel settings
 These are my recommended settings:
 ![image](https://cdn.discordapp.com/attachments/509719897106939916/874169813759574026/unknown.png)
 
-## Windows Settings
+### Windows Settings
 1. Make sure your PC is set to performance mode in the power settings
 ![image](https://github.com/Kvitekvist/Auriel-s-Dream/blob/master/images/power%20plan.jpg)
 2. If you have less than 32GB RAM, set windows page file to 20GB
