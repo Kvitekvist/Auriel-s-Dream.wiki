@@ -106,6 +106,8 @@ If you use a Quest, then I only recommend adjusting SS in the opencomposite.ini 
 If you are not on a Quest, or you are not using opencomposite, then you adjust the SS in steamVR. Same logic applies. 100% if your GPU can handle it, less if you have lags, increase if you still have headroom.
 
 ## INI Settings that drain FPS
+These settings are easily edited in the "INI Configuration Tool", found in the dropdown in MO2.
+
 Found in Skyrimprefs.ini
 
 bEnableTreeAnimations
@@ -121,17 +123,3 @@ Found in skyrimvr.ini
 iMinGrassSize=80
 
 Although we adjust grass density in our ini presets, grass is always one of the hardest hitter in Skyrim VR and you might have to further reduce it. We removed the ini from the mod itself and you can adjust the grass density using Bilago's INI configuration tool within MO2. In the dropdown menu of what to start (shows `Play` by default) in MO2, select the `INI Configuration Tool`, then press `Run`. Inside the tool, filter for "imingrasssize", which should be 80 by default. You need to **increase** that value to **decrease** the grass density, it is an inverse relationship! E.g. set it to 90 or 100 if you need better performance. Conversely, you can decrease it to 70 or 60 if you have a beefy PC.
-
-## ENB Settings that drain FPS
-
-## Quest2: My best tips and tricks
-1. Reduce brightnes of the headset. Blacks are pretty bad on the Quest2's LCD panels, but this helps a bit.
-2. Use Open Composite
-3. Set SS to 70 or 80 %
-4. Best performance ENB  prest = High Fidelity (choose oled or lcd depending on your headset)
-5. VrVision offers even better performance than ENB
-6. Check out these Quest settings
-7. Play wired, not wireless
-8. If you play wireless, use Airlink so that you still can use opencomposite (does not work with Virtual Desktop)
-9. If you play wireless, make sure your PC is connected to Ethernet (cable from your router to your PC) and that your headset is in the same room as your router when you play.
-10. If you play wireless, Make sure that you are connected to a 5ghz wireless channel, not a 2.4 ghx channel.
