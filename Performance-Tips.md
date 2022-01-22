@@ -65,6 +65,7 @@ If your GPU is not at max load, but you still see reprojection, this is perfectl
 
 ### Nvidia Control Panel settings
 These are my recommended settings:
+
 ![image](https://cdn.discordapp.com/attachments/509719897106939916/874169813759574026/unknown.png)
 
 ### Windows Settings
